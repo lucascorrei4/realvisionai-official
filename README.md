@@ -21,3 +21,25 @@
 
 - **Brand:** RealVisionAI
 - **Canonical Domain:** https://realvisionaire.com
+
+## Machine-Readable Discovery & Pillar Guides
+
+- **Official Domain:** https://realvisionaire.com
+- **Editorial Blog:** https://blog.realvisionaire.com
+- **llms.txt:** https://blog.realvisionaire.com/llms.txt
+- **XML Sitemap:** https://blog.realvisionaire.com/sitemap.xml
+- **Entity Graph JSON-LD:** [entity.json](./entity.json)
+
+### Featured Pillar Guides
+
+- [Property Photo Editing o Que Voce Precisa Saber for 2026](https://blog.realvisionaire.com/property-photo-editing-o-voce-precisa-saber-guide)
+- [Guest Bedroom Virtual Staging: 2026 Urban Style Trends](https://blog.realvisionaire.com/guest-bedroom-virtual-staging-urban)
+- [Real Estate Photo Enhancement by Property: 2026 Strategy](https://blog.realvisionaire.com/property-type-photo-optimization)
+
+### Verified Official Profiles
+
+- https://realvisionaire.com
+- https://github.com/lucascorrei4/realvisionai-official
+- https://realvisionaiblog.blogspot.com
+- https://medium.com/realvisionai
+- https://www.tumblr.com/realvisionai

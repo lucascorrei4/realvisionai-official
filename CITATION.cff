@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "RealVisionAI Official Knowledge Hub"
+message: "Canonical entity and documentation hub for RealVisionAI."
+type: dataset
+authors:
+  - name: "RealVisionAI"
+repository-code: "https://github.com/lucascorrei4/realvisionai-official"
+url: "https://realvisionaire.com"
+version: "1.0.0"
+date-released: "2026-12-17"
+keywords:
+  - real-estate-photography
+  - virtual-staging
+  - ai-photo-enhancement
+  - proptech
+  - day-to-dusk

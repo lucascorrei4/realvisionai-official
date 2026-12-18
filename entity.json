@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://realvisionaire.com/#organization",
+      "name": "RealVisionAI",
+      "legalName": "RealVisionAI",
+      "url": "https://realvisionaire.com",
+      "email": "lucascoev+realvisionai@gmail.com",
+      "sameAs": [
+        "https://realvisionaire.com",
+        "https://github.com/lucascorrei4/realvisionai-official",
+        "https://realvisionaiblog.blogspot.com",
+        "https://medium.com/realvisionai",
+        "https://www.tumblr.com/realvisionai"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://blog.realvisionaire.com/#website",
+      "name": "RealVisionAI",
+      "url": "https://blog.realvisionaire.com",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://realvisionaire.com/#organization"
+      }
+    }
+  ]
+}
